@@ -1,0 +1,19 @@
+{
+  "name": "Görevlendirme · Öğretmen Görev Planlama",
+  "short_name": "Görevlendirme",
+  "description": "Öğretmen görevlendirme ve nöbet planlama uygulaması",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fafaf9",
+  "theme_color": "#0f3d2e",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
